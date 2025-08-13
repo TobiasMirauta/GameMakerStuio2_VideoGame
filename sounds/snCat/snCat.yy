@@ -1,0 +1,25 @@
+{
+  "$GMSound": "",
+  "%Name": "snCat",
+  "audioGroupId": {
+    "name": "audiogroup_default",
+    "path": "audiogroups/audiogroup_default",
+  },
+  "bitDepth": 1,
+  "bitRate": 128,
+  "compression": 1,
+  "conversionMode": 0,
+  "duration": 4.414558,
+  "name": "snCat",
+  "parent": {
+    "name": "Game#1",
+    "path": "Game#1.yyp",
+  },
+  "preload": false,
+  "resourceType": "GMSound",
+  "resourceVersion": "2.0",
+  "sampleRate": 44100,
+  "soundFile": "sncat.wav",
+  "type": 0,
+  "volume": 1.0,
+}

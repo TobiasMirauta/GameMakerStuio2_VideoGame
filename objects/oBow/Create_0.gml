@@ -1,0 +1,1 @@
+firigdelay=0;

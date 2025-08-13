@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"createSpikes",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"createSpikes",
+  "parent":{
+    "name":"Sequences",
+    "path":"folders/Sequences.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

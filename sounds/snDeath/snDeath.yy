@@ -1,0 +1,25 @@
+{
+  "$GMSound": "",
+  "%Name": "snDeath",
+  "audioGroupId": {
+    "name": "audiogroup_default",
+    "path": "audiogroups/audiogroup_default",
+  },
+  "bitDepth": 1,
+  "bitRate": 128,
+  "compression": 0,
+  "conversionMode": 0,
+  "duration": 0.253776,
+  "name": "snDeath",
+  "parent": {
+    "name": "Game#1",
+    "path": "Game#1.yyp",
+  },
+  "preload": false,
+  "resourceType": "GMSound",
+  "resourceVersion": "2.0",
+  "sampleRate": 44100,
+  "soundFile": "snDeath.wav",
+  "type": 0,
+  "volume": 1.0,
+}

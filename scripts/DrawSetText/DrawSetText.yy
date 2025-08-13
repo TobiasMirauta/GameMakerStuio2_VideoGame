@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"DrawSetText",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"DrawSetText",
+  "parent":{
+    "name":"Game#1",
+    "path":"Game#1.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
